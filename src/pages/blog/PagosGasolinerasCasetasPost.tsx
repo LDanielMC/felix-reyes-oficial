@@ -350,10 +350,10 @@ const PagosGasolinerasCasetasPost = () => {
                 <p className="text-xl text-muted-foreground leading-relaxed mb-8">
                   Este viernes <strong>27 de noviembre</strong> fue publicado el <strong>Acuerdo 177/2026</strong> de la Secretaría de Hacienda y Crédito Público, que determina los sectores estratégicos y actividades relevantes en términos del artículo 13 de la Ley de Economía Digital para Pagos Digitales y Electrónicos. <strong>Pronto ya no se va a poder pagar en efectivo en gasolineras y casetas.</strong>
                 </p>
-                {/* Portada cuadrada (1000x1000) con texto: se muestra completa, sin recorte */}
+                {/* Portada: mismo formato que los demás posts (ancho completo, recorte al centro) */}
                 {coverFailed ? (
                   <div
-                    className="w-full max-w-xl mx-auto aspect-square rounded-xl border border-dashed border-border bg-muted/40 flex flex-col items-center justify-center gap-3 text-muted-foreground"
+                    className="w-full aspect-video max-h-[500px] rounded-xl border border-dashed border-border bg-muted/40 flex flex-col items-center justify-center gap-3 text-muted-foreground"
                     role="img"
                     aria-label="Imagen de portada próximamente"
                   >
@@ -367,7 +367,7 @@ const PagosGasolinerasCasetasPost = () => {
                     width={1000}
                     height={1000}
                     fetchPriority="high"
-                    className="w-full max-w-xl mx-auto h-auto rounded-xl shadow-lg"
+                    className="w-full h-auto max-h-[500px] object-cover rounded-xl shadow-lg"
                     onError={() => setCoverFailed(true)}
                   />
                 )}
