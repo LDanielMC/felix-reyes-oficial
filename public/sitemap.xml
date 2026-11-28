@@ -83,12 +83,24 @@
   <!-- Blog -->
   <url>
     <loc>https://felixreyescontadores.com.mx/blog</loc>
-    <lastmod>2026-08-07</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- Blog: Buzón Tributario Estatal Morelos (más reciente) -->
+  <!-- Blog: Pagos en Gasolineras y Casetas (más reciente) -->
+  <url>
+    <loc>https://felixreyescontadores.com.mx/blog/pagos-gasolineras-casetas</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://felixreyescontadores.com.mx/pagos-gasolineras-casetas.webp</image:loc>
+      <image:title>Pagos en gasolineras y casetas: pronto ya no se podrá pagar en efectivo</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog: Reforma Fiscal 2027 -->
   <url>
     <loc>https://felixreyescontadores.com.mx/blog/reforma-fiscal-2027</loc>
     <lastmod>2026-09-11</lastmod>

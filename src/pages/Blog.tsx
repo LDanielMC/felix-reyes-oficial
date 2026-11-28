@@ -28,6 +28,18 @@ type ContentCard = ArticleCard | VideoCard;
 const contentCards: ContentCard[] = [
   // Orden descendente por fecha: más reciente primero
 
+  // 27 de noviembre, 2026
+  {
+    kind: 'article',
+    id: 'pagos-gasolineras-casetas',
+    title: 'Pagos en Gasolineras y Casetas: pronto ya no se podrá pagar en efectivo',
+    excerpt: 'El Acuerdo 177/2026 de la SHCP abre la puerta a los pagos digitales obligatorios en gasolineras y casetas. Conoce qué cambia y cómo prepararte.',
+    date: '27 de noviembre, 2026',
+    readTime: '4 min de lectura',
+    category: 'Fiscal',
+    imageUrl: '/pagos-gasolineras-casetas.webp',
+  },
+
   // 11 de septiembre, 2026
   {
     kind: 'article',
@@ -276,10 +288,11 @@ export default function Blog() {
                   whileHover="hover"
                   className="bg-card rounded-xl overflow-hidden h-full flex flex-col border border-border/50 transition-all duration-300"
                 >
-                  <div className="aspect-video overflow-hidden">
+                  <div className="aspect-video overflow-hidden bg-muted">
                     <motion.img
                       src={card.imageUrl}
                       alt={card.title}
+                      onError={(e) => { e.currentTarget.style.visibility = 'hidden'; }}
                       className="w-full h-full object-cover"
                       variants={{ hover: { scale: 1.05 } }}
                       transition={{ duration: 0.3 }}
