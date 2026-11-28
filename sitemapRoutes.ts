@@ -20,4 +20,10 @@ export const routes = [
   '/blog/plataformas-tecnologicas',
   '/blog/depositos-bancarios',
   '/blog/resumen-ejecutivo',
+  '/blog/declaracion-anual',
+  '/blog/reforma-laboral-2026',
+  '/blog/depositos-efectivo-140000',
+  '/blog/buzon-tributario-estatal-morelos',
+  '/blog/reforma-fiscal-2027',
+  '/blog/pagos-gasolineras-casetas',
 ];
