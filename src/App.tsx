@@ -19,6 +19,7 @@ import DepositosEfectivoPost from "./pages/blog/DepositosEfectivoPost";
 import BuzonTributarioPost from "./pages/blog/BuzonTributarioPost";
 import ReformaFiscal2027Post from "./pages/blog/ReformaFiscal2027Post";
 import PagosGasolinerasCasetasPost from "./pages/blog/PagosGasolinerasCasetasPost";
+import JornadaLaboral2027Post from "./pages/blog/JornadaLaboral2027Post";
 import { ServiceDetail } from "./components/ServiceDetail";
 import { Services } from "./components/Services";
 import { MainLayout } from "./components/layout/MainLayout";
@@ -123,6 +124,11 @@ const App = () => (
             <Route path="/blog/pagos-gasolineras-casetas" element={
               <MainLayout>
                 <PagosGasolinerasCasetasPost />
+              </MainLayout>
+            } />
+            <Route path="/blog/jornada-laboral-2027" element={
+              <MainLayout>
+                <JornadaLaboral2027Post />
               </MainLayout>
             } />
             

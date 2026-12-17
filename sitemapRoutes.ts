@@ -26,4 +26,5 @@ export const routes = [
   '/blog/buzon-tributario-estatal-morelos',
   '/blog/reforma-fiscal-2027',
   '/blog/pagos-gasolineras-casetas',
+  '/blog/jornada-laboral-2027',
 ];

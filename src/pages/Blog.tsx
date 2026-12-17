@@ -28,6 +28,18 @@ type ContentCard = ArticleCard | VideoCard;
 const contentCards: ContentCard[] = [
   // Orden descendente por fecha: más reciente primero
 
+  // 17 de diciembre, 2026
+  {
+    kind: 'article',
+    id: 'jornada-laboral-2027',
+    title: 'Registro Electrónico de la Jornada Laboral 2027',
+    excerpt: 'La STPS publicó en el DOF las disposiciones del registro electrónico de la jornada laboral: plazos por tamaño de empresa, excepciones y obligaciones.',
+    date: '17 de diciembre, 2026',
+    readTime: '5 min de lectura',
+    category: 'Laboral',
+    imageUrl: '/jornada-laboral-2027.webp',
+  },
+
   // 27 de noviembre, 2026
   {
     kind: 'article',
