@@ -27,4 +27,5 @@ export const routes = [
   '/blog/reforma-fiscal-2027',
   '/blog/pagos-gasolineras-casetas',
   '/blog/jornada-laboral-2027',
+  '/blog/reformas-fiscales-morelos-2027',
 ];

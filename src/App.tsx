@@ -20,6 +20,7 @@ import BuzonTributarioPost from "./pages/blog/BuzonTributarioPost";
 import ReformaFiscal2027Post from "./pages/blog/ReformaFiscal2027Post";
 import PagosGasolinerasCasetasPost from "./pages/blog/PagosGasolinerasCasetasPost";
 import JornadaLaboral2027Post from "./pages/blog/JornadaLaboral2027Post";
+import ReformasFiscalesMorelos2027Post from "./pages/blog/ReformasFiscalesMorelos2027Post";
 import { ServiceDetail } from "./components/ServiceDetail";
 import { Services } from "./components/Services";
 import { MainLayout } from "./components/layout/MainLayout";
@@ -129,6 +130,11 @@ const App = () => (
             <Route path="/blog/jornada-laboral-2027" element={
               <MainLayout>
                 <JornadaLaboral2027Post />
+              </MainLayout>
+            } />
+            <Route path="/blog/reformas-fiscales-morelos-2027" element={
+              <MainLayout>
+                <ReformasFiscalesMorelos2027Post />
               </MainLayout>
             } />
             

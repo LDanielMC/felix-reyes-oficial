@@ -28,6 +28,18 @@ type ContentCard = ArticleCard | VideoCard;
 const contentCards: ContentCard[] = [
   // Orden descendente por fecha: más reciente primero
 
+  // 29 de diciembre, 2026
+  {
+    kind: 'article',
+    id: 'reformas-fiscales-morelos-2027',
+    title: 'Reformas Fiscales Aplicables para Morelos 2027',
+    excerpt: 'Decretos 2712 y 2713: impuestos que no aumentan, buzón estatal, cedulares de inmuebles y multas.',
+    date: '29 de diciembre, 2026',
+    readTime: '6 min de lectura',
+    category: 'Fiscal',
+    imageUrl: '/reformas-fiscales-morelos-2027.webp',
+  },
+
   // 17 de diciembre, 2026
   {
     kind: 'article',
