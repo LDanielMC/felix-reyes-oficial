@@ -451,6 +451,17 @@ const ReformasFiscalesMorelos2027Post = () => {
                       </Link>.
                     </p>
                   </div>
+                  <p className="text-muted-foreground leading-relaxed mt-6">
+                    Portal oficial:{' '}
+                    <a
+                      href="https://buzon-tributario.morelos.gob.mx/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-primary font-semibold hover:underline"
+                    >
+                      Buzón Tributario Estatal de Morelos
+                    </a>.
+                  </p>
                 </motion.section>
 
                 {/* III. Exención del impuesto sobre nómina */}
